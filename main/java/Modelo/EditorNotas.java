@@ -46,7 +46,7 @@ public class EditorNotas {
         this.archivoActual = archivo;
     }
 
-    /** Devuelve el archivo que se editó por última vez. */
+    // Devuelve el archivo que se editó por última vez.
     public File getArchivoActual() {
         return archivoActual;
     }

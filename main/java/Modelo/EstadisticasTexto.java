@@ -5,13 +5,6 @@ import java.io.File;
 import java.io.FileReader;
 import java.io.IOException;
 
-/**
- * EJERCICIO 2 – Estadísticas de Texto
- *
- * Lee un archivo .txt línea por línea con BufferedReader y
- * calcula el total de líneas, palabras y caracteres.
- * No contiene nada de interfaz gráfica.
- */
 public class EstadisticasTexto {
 
     // Total de líneas que tiene el archivo
@@ -33,13 +26,7 @@ public class EstadisticasTexto {
         this.nombreArchivo   = "";
     }
 
-    /**
-     * Analiza el archivo recibido y guarda las estadísticas internamente.
-     * Después de llamar este método se pueden leer los resultados con los getters.
-     *
-     * @param archivo  Archivo .txt a analizar.
-     * @throws IOException Si ocurre un error al leer.
-     */
+
     public void analizarArchivo(File archivo) throws IOException {
         // Reiniciar contadores antes de analizar un nuevo archivo
         totalLineas     = 0;
@@ -73,7 +60,6 @@ public class EstadisticasTexto {
         }
     }
 
-    // ── Getters ───────────────────────────────────────────────────────────
 
     public int    getTotalLineas()     { return totalLineas;     }
     public int    getTotalPalabras()   { return totalPalabras;   }

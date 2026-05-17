@@ -6,13 +6,6 @@ import java.io.FileReader;
 import java.io.IOException;
 import java.util.ArrayList;
 
-/**
- * EJERCICIO 3 – Visualizador CSV
- *
- * Lee un archivo .csv con BufferedReader, separa columnas con String.split(",")
- * y almacena los datos en un ArrayList de filas.
- * No contiene nada de interfaz gráfica.
- */
 public class VisualizadorCSV {
 
     // Primera fila del CSV: nombres de las columnas
@@ -30,15 +23,6 @@ public class VisualizadorCSV {
         this.nombreArchivo = "";
     }
 
-    // ──────────────────────────────────────────────────────────────────────
-
-    /**
-     * Lee el archivo CSV y almacena los datos internamente.
-     * La primera fila se usa como encabezados de columna.
-     *
-     * @param archivo  Archivo .csv a leer.
-     * @throws IOException Si ocurre un error al leer.
-     */
     public void leerCSV(File archivo) throws IOException {
         // Limpiar datos de una carga anterior
         filasDatos.clear();
@@ -84,8 +68,6 @@ public class VisualizadorCSV {
             }
         }
     }
-
-    // ── Getters ───────────────────────────────────────────────────────────
 
     public String[]           getEncabezados()   { return encabezados;          }
     public ArrayList<String[]> getFilasDatos()   { return filasDatos;           }

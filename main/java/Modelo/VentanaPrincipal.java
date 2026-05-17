@@ -16,12 +16,9 @@ import java.io.IOException;
 
 public class VentanaPrincipal extends Application {
 
-    // ── Objetos de lógica (sin GUI) ───────────────────────────────────────
     private EditorNotas       editorNotas       = new EditorNotas();
     private EstadisticasTexto estadisticasTexto = new EstadisticasTexto();
     private VisualizadorCSV visualizadorCSV   = new VisualizadorCSV();
-
-    // ──────────────────────────────────────────────────────────────────────
 
     @Override
     public void start(Stage escenarioPrincipal) {
